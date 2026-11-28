@@ -23,7 +23,24 @@
 https://prospexg3.pythonanywhere.com/
 
 ## Final Status Report
-- What we completed
-- What we were in the middle of implementing
-- Future plans
-- Any known problems/bugs
+### What we completed
+### What We Completed
+- Working MVP including:
+  - User authentication (sign up, log in, log out) with login required on protected pages
+  - Dashboard showing the user's job applications, with filtering by status
+  - Job tracking: add and edit jobs, set work type (remote, hybrid, in person), and track status through each application stage
+  - Company management: including creating a company inline from the job and contact forms (case-insensitive, so duplicates aren't created)
+  - Contact management: contacts list, contact details, add, edit, and delete, with optional links to a company and job
+  - Profile page with display name and password changes
+  - Per-user data isolation: every query is scoped to the logged-in user
+- Flask backend with server-rendered Jinja templates and a consistent navigation flow
+- SQLite database with a relational schema (users, companies, jobs, contacts) using foreign keys, CHECK constraints, and cascading deletes
+- Data access layer (`db.py`) that keeps SQL out of the routes, with input validation and ownership checks
+- Automated tests with `unittest`: database access tests on an in-memory database, and page tests using Flask's test client
+- Database initialization script with sample data for demos
+- Public deployment on PythonAnywhere
+- Project presentation slides 
+
+### What we were in the middle of implementing
+### Future plans
+### Any known problems/bugs
