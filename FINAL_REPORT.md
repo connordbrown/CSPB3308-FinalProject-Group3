@@ -23,7 +23,6 @@
 https://prospexg3.pythonanywhere.com/
 
 ## Final Status Report
-### What we completed
 ### What We Completed
 - Working MVP including:
   - User authentication (sign up, log in, log out) with login required on protected pages
@@ -42,5 +41,19 @@ https://prospexg3.pythonanywhere.com/
 - Project presentation slides 
 
 ### What we were in the middle of implementing
+- Page tests for Jobs pages
+- Additional styling
+- Overall we were on time and under budget 
+
 ### Future plans
+- Features
+  - Adding jobs via API or link
+  - Reminders for follow ups and other tasks
+  - To-do lists for each application.
+- Styling and layout
+  - Additional beautification of site
+- Security prior to actual users
+  - Move the secret key to an environment variable
+  - Rate-limit logins
+
 ### Any known problems/bugs
