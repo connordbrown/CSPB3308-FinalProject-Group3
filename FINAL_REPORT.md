@@ -8,7 +8,7 @@
 
 | Name | GitHub Username | CU Email |
 | --- | --- | --- |
-| Matthew Etter | mattetter | maet3017@colorado.edu | 
+| Matthew Etter | mattetter | maet3017@colorado.edu |
 | Connor Brown | connordbrown | cdb@colorado.edu |
 | Leeza Etzenhouser | leezamiranda | leeza.etzenhouser@colorado.edu |
 | Dane Neves | danego | Dane.Neves@colorado.edu |
@@ -38,12 +38,12 @@ https://prospexg3.pythonanywhere.com/
 - Automated tests with `unittest`: database access tests on an in-memory database, and page tests using Flask's test client
 - Database initialization script with sample data for demos
 - Public deployment on PythonAnywhere
-- Project presentation slides 
+- Project presentation slides
 
 ### What we were in the middle of implementing
 - Page tests for Jobs pages
 - Additional styling
-- Overall we were on time and under budget 
+- Overall we were on time and under budget
 
 ### Future plans
 - Features
@@ -57,3 +57,11 @@ https://prospexg3.pythonanywhere.com/
   - Rate-limit logins
 
 ### Any known problems/bugs
+- Incomplete test coverage for Add/Edit Job pages
+- Fragile State Management:
+  - Both the Add/Edit Job and the Add/Edit Contact pages manage the user's selection for company id or company name in a less-than-robust manner. This is because the get_or_create_company method searches for a company matching the given text. If none are found, then it creates a new company.
+  - While this behavior is useful, it can lead to confusing app behavior if the user selects a known company id and also enters a new company name. These two inputs should be restricted based on the other's condition (clean, dirty, changed) using either pure JS or bringing in an entire front-end framework like React.
+- Dark Mode:
+  - Based on our group's own usage, we should seriously consider adding a dark mode to our app. With the majority of our developers preferring a darker theme, it stands to reason that much of our user-base will too.
+- Mobile Screens / Accessibility:
+  - One area for improvement would be to include more dynamic HTML and CSS styles for users on different screen sizes. Due to our limited time frame, we prioritized the desktop experience.
