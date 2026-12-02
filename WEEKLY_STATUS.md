@@ -1,8 +1,41 @@
 # Weekly Status: Prospex (Team 3)
 -------
+## November 18 Sprint 7 Review
+
+**Meeting:** November 18, 3pm MT, 30 Minutes, Zoom. Scrum master: Leeza Etzenhouser
+
+**Sprint Goal:**  Practice project walkthrough, slides for walkthrough presentation, delete_job, CSS/styling.
+
+**Next Sprint Goal** Final Report individual contributions, presentation rehearsals.
+
+![Trello board, Nov 18](docs/images/trello-2026-11-18.png)
+
+| Team member | Completed this sprint | Plan for next Sprint | Blocks |
+| --- | --- | --- | --- |
+| Matthew Etter | Added delete job functionality | Challenges, Plans Changed slides | none |
+| Connor Brown | Reviewed delete job & slides  | Project Retrospective slides | none
+| Leeza Etzenhouser | Demo/walkthrough order | Demo rehearse/video (if needed) | none |
+| Dane Neves | CSS styling (light mode) | Tools Used slides  | none |
+| | |  |  |
+
+**Decisions:**
+- Use light mode for walkthrough
+- Have one person (Leeza) drive walkthrough portion
+- Demonstrate more features with already-loaded data
+
+**Risks:**
+- Last minute stage fright
+
+**Retro:**
+- Went well: Noticed some easy-to-fix presentation bugs in our practice session.
+- Didn't work: Hard to transition to work during Thanksgiving break.
+- Changing next sprint: Moving to longer-term improvements on a more individual, forked-repo basis.
+-------
+
+-------
 ## November 11 Sprint 6 Review
 
-**Meeting:** November 6, 3pm MT, 60 Minutes, Zoom. Scrum master: Connor Brown
+**Meeting:** November 11, 3pm MT, 60 Minutes, Zoom. Scrum master: Connor Brown
 
 **Sprint Goal:**  Project demo practice planning, figure out last-minute technical issues.
 

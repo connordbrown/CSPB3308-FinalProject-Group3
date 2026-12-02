@@ -8,7 +8,7 @@
 
 | Name | GitHub Username | CU Email |
 | --- | --- | --- |
-| Matthew Etter | mattetter | maet3017@colorado.edu | 
+| Matthew Etter | mattetter | maet3017@colorado.edu |
 | Connor Brown | connordbrown | cdb@colorado.edu |
 | Leeza Etzenhouser | leezamiranda | leeza.etzenhouser@colorado.edu |
 | Dane Neves | danego | Dane.Neves@colorado.edu |
@@ -19,13 +19,13 @@
  Prospex is the single place to track all of your job applications and connections in order to simplify and organize your job search.
 
 ## Motivation:
-The job search process is often fragmented and spread out over many different sites and applications. We want to consolidate all of that into one place so the user can better keep track of applications, application status and connections. 
+The job search process is often fragmented and spread out over many different sites and applications. We want to consolidate all of that into one place so the user can better keep track of applications, application status and connections.
 
 ## Risks to project completion
 
  - *Risk #1* : Project creep, having too many features.
    - Mitigation: To be strict about feature set and maintain targeted goals.
-      
+
 - *Risk #2* : No prior experience working with these team members
   - Mitigation: Weekly meetings and frequent communication through group message and Trello.
 
@@ -34,10 +34,10 @@ The job search process is often fragmented and spread out over many different si
 
 - *Risk #4* : Lack of experience working with tools in project stack may lead to delays.
   - Mitigation: Ensure that we are accounting for the time required to learn new tools when we set goals.
- 
+
  ## Development method:
-  Scrum, with week-long sprints and weekly check-ins. 
-  
+  Scrum, with week-long sprints and weekly check-ins.
+
   - The weekly meetings are 30 minutes on Zoom, following this format: Standup; End-of-Sprint Demonstration; Sprint Retrospective.
   - Scrum-master rotates weekly.
   - Task tracking with Trello: task columns are Product Backlog, Sprint Backlog, In Progress, Done.
@@ -63,19 +63,21 @@ The job search process is often fragmented and spread out over many different si
  ```
 
  ### Run Script:
- ```bash 
+ ```bash
  flask --app app run
  ```
 
-### Run Tests: 
+### Run Tests:
 ```bash
 python -m unittest -v
 ```
 
-### Demo
+### Demo:
 - run once prior to running the app
   ```bash
   python init_db.py
   ```
 
+## Final Report / Summary
+[Final Report link](FINAL_REPORT.md)
 
